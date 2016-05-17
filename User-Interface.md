@@ -3,7 +3,7 @@ The app opens to a splash screen.
 <img src="https://github.com/dmringo/play-abq/blob/master/screenshots/splash-v23.png" width="270px" height="480px">
 <br>
 
-Users can select different filters in order to find parks and community centers with the given features.
+<p>Users can select different filters in order to find parks and community centers with the given features.</p>
 <img src="https://github.com/dmringo/play-abq/blob/master/screenshots/filter-v23.png" width="270px" height="480px">
 <br>
 
